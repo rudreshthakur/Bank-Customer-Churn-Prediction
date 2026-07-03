@@ -116,12 +116,12 @@ jupyter notebook customer_churn_prediction.ipynb
 - Deep learning-based churn prediction
 
 ---
-
 ## Author
 
-**Sarthak Agrawal**
+**Rudresh Thakur**
 
-B.Tech, Aerospace Engineering  
+BS Chemistry
 Indian Institute of Technology Kanpur
 
-GitHub: https://github.com/sarthakag24
+GitHub: https://github.com/rudreshthakur
+
